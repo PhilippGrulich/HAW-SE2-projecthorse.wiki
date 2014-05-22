@@ -66,7 +66,7 @@ Siehe auch:
 ### Delta: (Zeit)
 Je nachdem was alles berechnet wurde, dauert ein render()-Schleifendurchlauf (Gameloop) unterschiedlich lange.
 
-Ein Pferd soll aber immer 10 Pixel pro Sekunde laufen, egal ob die Schleife 20 oder 100 mal durchlaufen wurde. Aus diesem Grund geben wir immer eine Zeit in Sekunden mit, die seitdem letzten Aufruf vergangen ist: **"delta"**.
+Ein Pferd soll aber immer 10 Pixel pro Sekunde laufen, egal ob die Schleife 20 oder 100 mal durchlaufen wurde. Aus diesem Grund geben wir immer eine Zeit in Sekunden mit, die seit dem letzten Aufruf vergangen ist: **"delta"**.
 Delta ist die Zeit in Sekunden, die seit dem letzten Aufruf vergangen ist.
 
 Delta dient uns also als Faktor für alles Zeitbasierte. Z.B. Bewegung.
