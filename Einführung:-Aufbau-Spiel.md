@@ -1,5 +1,5 @@
 ### Die Gameloop:
-Da wir kein normales Programm haben, das einmal durchläuft und beendet, brauchen wir eine Endlosschleife.
+Da wir kein normales Programm haben, das einmal durchläuft und endet, brauchen wir eine Endlosschleife.
 
 Diese Gameloop läuft bis das Spiel beendet wird. libgdx läuft Eventbasiert, deswegen sehen wir nicht direkt irgendwo ein while(true). Stattdessen gibt es eine Methode, die immer wieder aufgerufen wird. _(Der "ApplicationListener.render()" block.)_ (Diesen werden wir also später überschreiben und dort läuft dann das Spiel.)
 _Genauere Info unter: https://github.com/libgdx/libgdx/wiki/The-life-cycle_
