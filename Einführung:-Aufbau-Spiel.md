@@ -2,7 +2,7 @@
 Da wir kein normales Programm haben, das einmal durchläuft und endet, brauchen wir eine Endlosschleife.
 
 Diese Gameloop läuft bis das Spiel beendet wird. libgdx läuft Eventbasiert, deswegen sehen wir nicht direkt irgendwo ein while(true). Stattdessen gibt es eine Methode, die immer wieder aufgerufen wird. _(Der "ApplicationListener.render()" block.)_ (Diesen werden wir also später überschreiben und dort läuft dann das Spiel.)
-_Genauere Info unter: https://github.com/libgdx/libgdx/wiki/The-life-cycle_
+_Genauere Info unter: [libgdx LifeCycle](https://github.com/libgdx/libgdx/wiki/The-life-cycle)_
 
 In dieser Schleife muss alles passieren was das Spiel betrifft.
 Am wichtigsten:
@@ -57,9 +57,10 @@ Aus der Gameloop wird jetzt "stage.act(delta)" aufgerufen. Dadurch wird das ganz
 Das gilt natürlich auch für andere Ereignisse, also z.B. anklicken (touchDown()).
 
 Siehe auch:
-http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Actor.html
-http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Group.html
-http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Stage.html
+
+[Actor](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Actor.html), 
+[Group](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Group.html), 
+[Stage](http://libgdx.badlogicgames.com/nightlies/docs/api/com/badlogic/gdx/scenes/scene2d/Stage.html)
 
 
 ### Delta: (Zeit)
