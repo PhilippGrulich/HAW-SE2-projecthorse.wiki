@@ -1,1 +1,1 @@
-[[/Mordor/eye.jpg]]
+![](http://www.directupload.net/file/d/3637/4l5l2toa_jpg.htm)
