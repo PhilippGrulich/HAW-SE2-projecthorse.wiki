@@ -17,10 +17,17 @@ Die Plugin Location ist : https://dl-ssl.google.com/android/eclipse/
 
 Nach dem Hinzufügen dann den kompletten Zweig "Developer Tools" wählen.
 
+***
+
 2. GitHub Plugin
 Über Help->Install New Software-> Im der Außwahlbox "Kepler - http://download.eclipse.org/releases/kepler" wählen.
 Dann in dem Suchfeld GitHub eingeben und danach das Plugin "Eclipse GitHub integration with task focused interface" wählen und installieren.
+
 ![](http://s2.postimg.org/9zhmboto9/Github_Plugin.jpg)
+
+
+***
+
 3. Gradle Plugin
 Über Help->Eclipse Marketplace -> Suchen nach "Gradle" -> "Gradle IDE Pack" installieren.  
 ![](http://s3.postimg.org/7worjkdzn/Gradle_Install.jpg)
