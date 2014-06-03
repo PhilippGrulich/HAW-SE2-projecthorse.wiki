@@ -46,9 +46,10 @@ Während der Installation kommt wahrscheinlich eine Warnung, diese einfach mit "
 Über File -> Import... -> Gradle -> Gradle Project
 
 Im Feld "Root Folder" den Ordner des entpackten zip-Archives auswählen und auf "Build Model" klicken.
+
 ![](http://s29.postimg.org/tcjoppjon/build_model.jpg)
 
-Das Erstellen des Models kann einige Minuten dauern ... Wenn das fertig ist, alle Ordner auswählen und auf "Finish" klicken. Jetzt wird das Projekt mit allen Dependencies importiert
+Das Erstellen des Models kann einige Minuten dauern ... Wenn das fertig ist, alle Ordner auswählen und auf "Finish" klicken. Jetzt wird das Projekt mit allen Dependencies importiert.
 
 ![](http://s4.postimg.org/51mbdc3fx/import_project.jpg)
 
