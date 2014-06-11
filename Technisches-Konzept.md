@@ -1,3 +1,5 @@
+#Komponenten:
+![](img/uml-komponenten.JPG)
 
 ## Beschreibung der Komponenten:
 ###Game Manager:
