@@ -94,4 +94,3 @@ Frameworks.
 **Vorbedingung für:**  alle Komponenten <br>
 
 
-[Als PDF](Dokumentation V1.0.pdf)
