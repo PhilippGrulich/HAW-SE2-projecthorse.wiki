@@ -1,4 +1,4 @@
-#Komponenten:
+##Komponenten:
 ![](img/uml-komponenten.JPG)
 
 ## Beschreibung der Komponenten:
