@@ -1,3 +1,4 @@
+
 ## Beschreibung der Komponenten:
 ###Game Manager:
 
