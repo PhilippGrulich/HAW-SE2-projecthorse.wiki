@@ -1,6 +1,8 @@
+**Content**
+[Grafik-Ressourcen](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Grafik-Ressourcen)
+***
 **Dokumentation**
 * [Fachliches Konzept](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Fachliches-Konzept)
-
 
 ***
 **Anleitungen**
