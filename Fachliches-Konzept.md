@@ -1,4 +1,3 @@
-# Fachliches Konzept: projecthorse
 
 ## **Allgemeines**
 Die Zielgruppe des Android-Spiels sind Mädchen zwischen 6 und 14 Jahren. Die Spielerinnen werden von ihrem Pferd auf einer Art „Weltreise“ begleitet und können im Zuge dieser Reise verschiedene Länder und Kontinente besuchen. Ein Land wird dabei in verschiedene Städte aufgeteilt, wo sie Mini-Games spielen, sowie sich Informationen zu den Städten und Besonderheiten des Landes durchlesen können.
