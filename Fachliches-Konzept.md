@@ -41,3 +41,4 @@ Bei diesem kleinen Spiel muss ein Pferd unter 3 Hütchen gefunden werden. Dabei 
 * Such das Pferd
 * PacHorse
 
+[Als PDF](Dokumentation V1.0.pdf)

@@ -1,3 +1,5 @@
+##Komponenten:
+![](img/uml-komponenten.JPG)
 
 ## Beschreibung der Komponenten:
 ###Game Manager:
@@ -90,3 +92,6 @@ Frameworks.
 
 **Vorbedingung:**  keine <br>
 **Vorbedingung für:**  alle Komponenten <br>
+
+
+[Als PDF](Dokumentation V1.0.pdf)
