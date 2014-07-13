@@ -8,8 +8,7 @@
 **Dokumentation**
 * [Fachliches Konzept](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Fachliches-Konzept)
 * [Technisches Konzept ](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Technisches-Konzept)
-* **Protokoll**
- * test
+* [Coderichtlinien](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Coderichtlinien)
 
 
 ***
