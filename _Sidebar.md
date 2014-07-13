@@ -9,7 +9,7 @@
 * [Fachliches Konzept](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Fachliches-Konzept)
 * [Technisches Konzept ](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Technisches-Konzept)
 * [Coderichtlinien](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Coderichtlinien)
-
+* [Lizenz](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Lizenz)
 
 ***
 **Anleitungen**
