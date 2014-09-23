@@ -6,6 +6,10 @@ Sobald ihr dann neue Assets in den Ordnern anlegt oder löscht, dann müsst ihr 
 
 Achtet bitte darauf, dass in dem asset-Ordner unter "pictures", "sounds" und "music" nun die Assets immer in die jeweiligen LevelID-Ordner eingespeichert werden. Die Lizenzen werden in die jeweiligen Lizenz-Dateien eingefügt. Die Ordnerstruktur wie ihr sie nun vorfindet, soll so bestehen bleiben.
 
+Für diejenigen, die dem TexturePacker über einige Parameter noch Dinge wie z.B. das Dateiformat der Pages oder die Limitation der Bilder im Arbeitsspeicher mitteilen wollen, ist hier ein Link in dem Erklärt wird, wie dies über eine Konfigurationsdatei möglich ist: https://github.com/libgdx/libgdx/wiki/Texture-packer
+
+
+
 **Lizenzeinträge**
 
 Die Eintragung der Lizenzen in die txt-files sieht wie folgt aus:
