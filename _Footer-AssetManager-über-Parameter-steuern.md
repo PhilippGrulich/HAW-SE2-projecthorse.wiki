@@ -1,2 +1,0 @@
-Hier ist noch ein interessanter Link für diejenigen, die das "Packen" ihrer Bilder über einige Parameter steuern wollen: https://github.com/libgdx/libgdx/wiki/Texture-packer
-Unter den Überschriften "Configuration" und "Settings" wird erklärt, wie das geht.
