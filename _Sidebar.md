@@ -11,6 +11,7 @@
 * [Coderichtlinien](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Coderichtlinien)
 * [Lizenz](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Lizenz)
 * [AssetManager Usage](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/AssetManager-Usage)
+* [Swipe-Steuerung](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Steuerung-mittels-Wisch-Bewegungen)
 
 ***
 **Anleitungen**
