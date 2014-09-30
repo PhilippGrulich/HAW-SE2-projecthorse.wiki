@@ -33,7 +33,7 @@ Vorteilhaft für alle Spiele ist es, wenn man mit eine Stage und Actors arbeitet
 22	Gdx.input.setInputProcessor(new StageGestureDetector(stage, true, mode));
 ```
 
-In Zeile 1 wird erst einmal die Stage erstellt und der Viewport übergeben.
+In Zeile 1 wird erst einmal die Stage erstellt und der Viewport, sowie der Batch übergeben.
 Zeile 2 bis 15 ist schon fast die komplette Implementierung der Swipe-Steuerung. Es wird eine innere, anonyme Unterklasse vom SwipeListener erstellt und eine Instanz von dieser Klasse erzeugt. Beim Erben von SwipeListener wird verlangt, dass die Methode `public void swiped(SwipeEvent event, Actor actor)` überschrieben wird. In dieser Methode sollte alles passieren, was beim Auftreten einer Swipe-Geste passieren soll.
 
 Natürlich brauchen wir auch noch einen Actor, in diesem Bespiel ein Player. Dieser wird in den Zeilen 16 - 20 erstellt und initialisiert. Am wichtigsten ist dabei die Zeile 17, hier wird dem Actor der erstellte Listener zugeordnet. Ein (Swipe)Listener kann einem oder mehreren Actors zugeordnet werden. Innerhalb der swiped-Methode hat man über den Parameter actor Zugriff auf den Actor auf dem der Listener gerade aufgerufen wurde. Der andere Parameter ist das aufgetretene Event. Über dieses SwipeEvent kriegt man per getDirection()-Methode Zugriff auf die Richtung der Swipe-Geste und kann diese z.B. mit der Richtung des Players vergleichen oder mittels `switch ... case ...` Anweisung ausgewertet und differenziert werden.
