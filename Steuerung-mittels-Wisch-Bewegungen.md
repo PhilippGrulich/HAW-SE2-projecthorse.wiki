@@ -3,7 +3,7 @@ Da immer mehr Spiele entstehen, will ich hier kurz vorstellen, wie man die Steue
 Vorteilhaft für alle Spiele ist es, wenn man mit eine Stage und Actors arbeitet. Dies sind von LibGDX bereitgestellte Klassen und man findet dafür auch recht viele Tutorials im Internet. Auf diesem Konzept baut auch die Implementierung der Swipe-Steuerung auf. In meinem Beispiel verwende ich als Actor unseren [Player](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/blob/master/core/src/com/haw/projecthorse/player/Player.java) und eine Scene2D Stage.
 
 ```Java
-1	stage = new Stage(getViewport());
+1	stage = new Stage(getViewport(), getSpriteBatch());
 
 2	SwipeListener listener = new SwipeListener() {
 			
