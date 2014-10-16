@@ -27,3 +27,20 @@ http://www.youtube.com/watch?v=5ir2g8AX1hM
 
 * **Sprint Retrospektive:**
 http://www.youtube.com/watch?v=PXrgS4R6cy4
+
+
+*****************************************************************************************
+## Beschreibung unseres Vorgehensmodells für SE2P1 am 21.10.14
+
+### Aufgabe 2:
+_Beschreibung des Vorgehensmodells:_
+
+Wir haben uns für das Modell Scrum entschieden. Unsere Sprints gehen ca. 3-4 Wochen. Was bedeutet, dass wir das Sprint Planing ca. alle 4 Wochen abhalten. In diesem Meeting führen wir ebenfalls ein Scrum Review und eine Sprint Retrospektive durch. Die Product Backlogs sind die Issues im GitHub Repository. Ebenfalls sind dort die Product Increments abgelegt. In unserem monatlichen Treffen besprechen wir u.a. folgende Punkte:
+
+Was haben wir im letzten Sprint geschafft? (Scrum Review)
+Welche der noch offenen Issues (Product Backlogs) wurden umgesetzt? 
+Wo traten Probleme auf(Kommunikation, Umsetzung, technische Probleme)? Und dafür Lösungen finden.
+Wie war die Arbeitsweise und was kann an ihr verbessert werden? (Sprint Retrospektive)
+Was sind die Ziele und Aufgaben für den nächsten Sprint und wer möchte sich welcher Aufgabe annehmen?
+
+Weiterhin setzen wir uns in Teams zusammen wählen uns offene Issues und bearbeiten diese. Wir helfen uns gegenseitig bei Problemen und kommunizieren regelmäßig, wenn nicht in der SE2 Vorlesung, via E-Mail, GitHub oder IRC miteinander. Somit entfällt die Durchführung des Daily Scrum. Der Product Owner(?oder vertue ich mich gerade?) ist Viktor, welcher die Schnittstelle zu Herrn Zukunft (Kunde) ist. Einen Scrum Master gibt es nicht. 
