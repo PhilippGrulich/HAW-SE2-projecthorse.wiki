@@ -44,3 +44,19 @@ Wie war die Arbeitsweise und was kann an ihr verbessert werden? (Sprint Retrospe
 Was sind die Ziele und Aufgaben für den nächsten Sprint und wer möchte sich welcher Aufgabe annehmen?
 
 Weiterhin setzen wir uns in Teams zusammen wählen uns offene Issues und bearbeiten diese. Wir helfen uns gegenseitig bei Problemen und kommunizieren regelmäßig, wenn nicht in der SE2 Vorlesung, via E-Mail, GitHub oder IRC miteinander. Somit entfällt die Durchführung des Daily Scrum. Der Product Owner(?oder vertue ich mich gerade?) ist Viktor, welcher die Schnittstelle zu Herrn Zukunft (Kunde) ist. Einen Scrum Master gibt es nicht. 
+
+/**
+Ich würde eher sagen das wir keinen Product Owner im Team haben ... 
+Wollen wir die Rolle sonst anders nennen? Also einfach Projekt Leiter und das Viktor hauptsächlich für die Kommunikation zu Herr Zukunft zuständig ist.
+Denn ein PO und Scrum Maseter sind ja dann doch eher speziellere Rollen. 
+Wobei Herr Zukunft selbst vielleicht PO ist..
+
+http://scrum-master.de/Scrum-Rollen/Scrum-Rollen_Product_Owner
+Was der Product Owner NICHT tut
+Rolle des Chefs für das Team übernehmen
+Daily Scrums moderieren oder ungefragt dort reden
+Während des Sprints den Sprint Backlog beeinflussen (Zusatzanforderungen, Streichung von Aufgaben etc.)
+im Projekt als Team Member (z.B. Entwickler, Software-Architekt) mitarbeiten (? Interessenkonflikt!)
+versuchen, gleichzeitig den ScrumMaster zu mimen (? Interessenkonflikt!)
+seine Aufgabe nur zu Beginn und am Ende der Sprints wahrnehmen
+*/
