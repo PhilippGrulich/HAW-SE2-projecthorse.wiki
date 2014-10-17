@@ -35,9 +35,9 @@ http://www.youtube.com/watch?v=PXrgS4R6cy4
 ### Aufgabe 2:
 _Beschreibung des Vorgehensmodells:_
 
-Wir haben uns für das Modell Scrum entschieden. Unsere Sprints gehen ca. 3-4 Wochen. Was bedeutet, dass wir das Sprint Planing ca. alle 4 Wochen abhalten. In diesem Meeting führen wir ebenfalls ein Scrum Review und eine Sprint Retrospektive durch. Die Product Backlogs sind die Issues im GitHub Repository. Ebenfalls sind dort die Product Increments abgelegt. In unserem monatlichen Treffen besprechen wir u.a. folgende Punkte:
+Wir haben uns für das Modell Scrum entschieden. Unsere Sprints gehen ca. 3-4 Wochen. Was bedeutet, dass wir das Sprint Planing ca. alle 4 Wochen abhalten. In diesem Meeting führen wir ebenfalls ein Sprint Review und eine Sprint Retrospektive durch. Die Product Backlogs sind die Issues im GitHub Repository. Ebenfalls sind dort die Product Increments abgelegt. In unserem monatlichen Treffen besprechen wir u.a. folgende Punkte:
 
-Was haben wir im letzten Sprint geschafft? (Scrum Review)
+Was haben wir im letzten Sprint geschafft? (Sprint Review)
 Welche der noch offenen Issues (Product Backlogs) wurden umgesetzt? 
 Wo traten Probleme auf(Kommunikation, Umsetzung, technische Probleme)? Und dafür Lösungen finden.
 Wie war die Arbeitsweise und was kann an ihr verbessert werden? (Sprint Retrospektive)
