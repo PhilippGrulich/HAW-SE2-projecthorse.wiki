@@ -21,4 +21,4 @@ Die Eintragung der Lizenzen in die txt-files sieht wie folgt aus:
 Bsp.: 
 `worldmap; hintergrund.png; cc-0; unbekannt; kein Kommentar`
 
-Die letzten beiden Einträge sind technisch optional, will heißen: für die Prüfung irrelevant ;) Wichtig ist, dass mit Semikolon getrennt wird! Innerhalb derer dürfen aber keine Semikolons auftreten. Groß- und Kleinschreibung muss nicht beachtet werden :) 
+Die letzten beiden Einträge sind technisch optional, will heißen: für die Prüfung irrelevant ;) Wichtig ist, dass mit Semikolon getrennt wird! Innerhalb derer dürfen aber keine Semikolons auftreten. Groß- und Kleinschreibung muss allerdings doch bei der LevelID und dem Dateinamen nun, 18.10.14, **doch beachtet werden** ;) Bei den Lizenzen ist dies nicht wichtig, aber achtet auf die Bindestriche!
