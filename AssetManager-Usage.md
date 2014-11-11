@@ -16,6 +16,8 @@ _Music:_ mit `loadMusic(levelID)` wird die Musik des jeweiligen Levels geladen, 
 
 _Fonts:_ TODO
 
+Der AssetManager verfügt über ein, zwei weitere Funktionen die nützlich sein könnten, die hier nicht gelistet sind.
+
 **Lizenzeinträge**
 
 Die Eintragung der Lizenzen in die txt-files sieht wie folgt aus:
