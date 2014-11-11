@@ -7,9 +7,13 @@ Achtet bitte darauf, dass in dem asset-Ordner unter "pictures", "sounds" und "mu
 Für diejenigen, die dem TexturePacker über einige Parameter noch Dinge wie z.B. das Dateiformat der Pages oder die Limitation der Bilder im Arbeitsspeicher mitteilen wollen, ist hier ein Link in dem Erklärt wird, wie dies über eine Konfigurationsdatei möglich ist: https://github.com/libgdx/libgdx/wiki/Texture-packer
 
 **Nutzung der Assets**
+
 _TextureRegions:_ mit `getTextureRegions(levelID, filename)` wird die TextureRegion für das angegebene Level und der Bezeichnung (**ohne** extension) geladen. 
+
 _Sounds:_ mit `loadSounds(levelID)` werden die Sounds des jeweiligen Levels geladen, mit `playSound(levelID, name)` wird der jeweilige Sound des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt und mit `changeSoundVolume(volume)` kann die Lautstärke (0.0 - 1.0) der Sounds angepasst werden.
+
 _Music:_ mit `loadMusic(levelID)` wird die Musik des jeweiligen Levels geladen, mit `playMusic(levelID, name)` wird die jeweilige Musik des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt, sowie mit `changeSoundVolume(levelID, name, volume)` kann die Lautstärke (0.0 - 1.0) der Musik angepasst und mit `turnMusicOff(levelID, name)` kann die Musik wieder abgestellt werden.
+
 _Fonts:_ TODO
 
 **Lizenzeinträge**
