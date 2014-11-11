@@ -1,14 +1,16 @@
 **AssetManager**
 
-Wenn ihr nun den AssetManager nutzt, müsst ihr als Erstes die main in der Packer.java im com.haw.projecthors.desktop package starten. Dadurch wird eine .atlas-Datei für die Assets erstellt. 
-
-Sobald ihr dann neue Assets in den Ordnern anlegt oder löscht, dann müsst ihr den Packer ebenfalls einmal aufrufen. Und anschließend das Projekt cleanen (Eclipce: Project -> Clean). Dies ist allerdings nur in der Entwicklungszeit notwendig, da die spätere .atlas-Datei einmal erzeugt wird und dann fest integriert ist. Der Packer wird dann aus dem Projekt auch entfernt.
+Wenn ihr nun den AssetManager nutzt, müsst ihr, sofern keine neuen Assets hinzugekommen sind, die main in der Packer.java im com.haw.projecthors.desktop package starten. Somit wird eine (neue) .atlas-Datei für alle Assets generiert.Anschließend sollte das Projekt einmal gecleant werden (Eclipce: Project -> Clean). Dies ist allerdings nur in der Entwicklungszeit notwendig, da die spätere .atlas-Datei einmal erzeugt wird und dann fest integriert ist. Der Packer wird dann aus dem Projekt auch entfernt.
 
 Achtet bitte darauf, dass in dem asset-Ordner unter "pictures", "sounds" und "music" nun die Assets immer in die jeweiligen LevelID-Ordner eingespeichert werden. Die Lizenzen werden in die jeweiligen Lizenz-Dateien eingefügt. Die Ordnerstruktur wie ihr sie nun vorfindet, soll so bestehen bleiben.
 
 Für diejenigen, die dem TexturePacker über einige Parameter noch Dinge wie z.B. das Dateiformat der Pages oder die Limitation der Bilder im Arbeitsspeicher mitteilen wollen, ist hier ein Link in dem Erklärt wird, wie dies über eine Konfigurationsdatei möglich ist: https://github.com/libgdx/libgdx/wiki/Texture-packer
 
-
+**Nutzung der Assets**
+_TextureRegions:_ mit `getTextureRegions(levelID, filename)` wird die TextureRegion für das angegebene Level und der Bezeichnung (**ohne** extension) geladen. 
+_Sounds:_ mit `loadSounds(levelID)` werden die Sounds des jeweiligen Levels geladen, mit `playSound(levelID, name)` wird der jeweilige Sound des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt und mit `changeSoundVolume(volume)` kann die Lautstärke (0.0 - 1.0) der Sounds angepasst werden.
+_Music:_ mit `loadMusic(levelID)` wird die Musik des jeweiligen Levels geladen, mit `playMusic(levelID, name)` wird die jeweilige Musik des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt, sowie mit `changeSoundVolume(levelID, name, volume)` kann die Lautstärke (0.0 - 1.0) der Musik angepasst und mit `turnMusicOff(levelID, name)` kann die Musik wieder abgestellt werden.
+_Fonts:_ TODO
 
 **Lizenzeinträge**
 
