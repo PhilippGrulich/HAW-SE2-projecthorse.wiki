@@ -18,3 +18,4 @@
 * [Eclipse Konfiguration und Erstinstallation des Projektes](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Eclipse-Konfiguration-und-Erstinstallation-des-Projektes)
 * [Einführung: Aufbau Spiel](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Einf%C3%BChrung:-Aufbau-Spiel)
 * [Was ist Scrum?](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Scrum)
+* [Das Lootsystem](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Das-Loot-System)
