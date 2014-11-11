@@ -7,3 +7,7 @@ Für Loot-Objekte gibt es bereits eine abstrakte Klasse "Loot". Jeder kann seine
  - public boolean doEquals(Object obj) - analog zu doHashCode, wir von equals aus Loot aufgerufen
 
 Zudem sollte man im Konstruktor den super-Konstruktor super(name, description); aufrufen. Hierbei steht _name_ natürlich für einen mehr oder weniger sprechenden Namen und _description_ für eine nicht zu lange Beschreibung dessen, was man gerade gedroppt hat. z.B. gibt es eine PlayerColor  mit dem Namen "Rot" und der Beschreibung "Die Farbe 'Rot' für dein Pferd".
+
+#### Speichern und Anzeigen von Loot
+In der Oberklasse Level steht eine Instanze der Klasse Chest als protected Variable "chest" zur Verfügung. Auf dieser ruft man chest.addLoot(Loot loot) oder chest.addLootAndShowAchievment(Loot loot) auf, um ein neues Loot-Objekt zu speichern und gegebenenfalls noch ein automatisch verschwindendes Achievment-Overlay anzeigen zu lassen.
+Sämtlicher, bisher gesammelter, Loot kann mit der Methode chest.showAllLoot() in einem Popup angezeigt werden. Beim Anzeigen des Popup wird das Level auf Pause gesetzt. Sobald bei dem Popup der "ok"-Button gedrückt wird, verschwindet das Popup und resume() wird auf dem unterliegenden Level aufgerufen. Beim Ende des Spiel muss noch chest.saveAllLoot(), um das gesammelte Loot auch im SaveGame zu speichern.
