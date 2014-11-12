@@ -14,7 +14,7 @@ _Sounds:_ mit `loadSounds(levelID)` werden die Sounds des jeweiligen Levels gela
 
 _Music:_ mit `loadMusic(levelID)` wird die Musik des jeweiligen Levels geladen, mit `playMusic(levelID, name)` wird die jeweilige Musik des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt, sowie mit `changeSoundVolume(levelID, name, volume)` kann die Lautstärke (0.0 - 1.0) der Musik angepasst und mit `turnMusicOff(levelID, name)` kann die Musik wieder abgestellt werden.
 
-_Fonts:_ TODO
+_Fonts:_ die Funktion `getHeadlineFont(size)` gibt eine Bitmapfont zurück die sich ganz gut für Überschriften eignet. Mit `getTextFont(size)` wird eine Bitmapfont erzeugt die für Texte geeignet ist. Size ist vom selbstdefinierten Typ FontSize. Mit ihr wird die Schriftgröße angegeben. Die FontSize lässt folgende Werte zu: `DREISSIG, VIERZIG, SECHZIG`. 
 
 Der AssetManager verfügt über ein, zwei weitere Funktionen die nützlich sein könnten, die hier nicht gelistet sind.
 
