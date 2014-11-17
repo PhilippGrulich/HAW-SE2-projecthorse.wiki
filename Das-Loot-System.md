@@ -2,7 +2,7 @@
 Das Lootsystem läuft über die Klasse "Chest", die Methoden zum Hinzufügen von Loot-Objekten, Anzeigen von Erfolgen und auch zum Anzeigen von gesammelten Loot-Objekten am Ende eines Levels. Eine Instanz dieser Klasse befindet sich in der protected Variable "chest" in der Level-Klasse, sodass alle Minispiele darauf zugreifen können.
 
 Für Loot-Objekte gibt es bereits eine abstrakte Klasse "Loot". Jeder kann seine eigenen Loot-Klasse erzeugen, indem er von dieser Klasse erbt und folgende Methoden implementiert:
- - public Drawable getImage() - gibt eine kleines Bild zurück, was das Loot repräsentiert, wie ein Stern, eine Medaille, o.Ä.
+ - public LootImage getImage() - gibt eine Instance von LootImage zurück. Das LootImage speichert welches Bild das Loot repräsentieren soll
  - public int doHashCode() - berechnet den Hash-Code des Objektes anhand seiner Instanzvariablen, wir von hashCode aus Loot aufgerufen
  - public boolean doEquals(Object obj) - analog zu doHashCode, wir von equals aus Loot aufgerufen
  - eine **parameterloser Konstruktor** für das Laden der Loots per Reflection
