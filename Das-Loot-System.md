@@ -5,6 +5,7 @@ Für Loot-Objekte gibt es bereits eine abstrakte Klasse "Loot". Jeder kann seine
  - public Drawable getImage() - gibt eine kleines Bild zurück, was das Loot repräsentiert, wie ein Stern, eine Medaille, o.Ä.
  - public int doHashCode() - berechnet den Hash-Code des Objektes anhand seiner Instanzvariablen, wir von hashCode aus Loot aufgerufen
  - public boolean doEquals(Object obj) - analog zu doHashCode, wir von equals aus Loot aufgerufen
+ - eine **parameterloser Konstruktor** für das Laden der Loots per Reflection
 
 Zudem sollte man im Konstruktor den super-Konstruktor super(name, description); aufrufen. Hierbei steht _name_ natürlich für einen mehr oder weniger sprechenden Namen und _description_ für eine nicht zu lange Beschreibung dessen, was man gerade gedroppt hat. z.B. gibt es eine PlayerColor  mit dem Namen "Rot" und der Beschreibung "Die Farbe 'Rot' für dein Pferd".
 
