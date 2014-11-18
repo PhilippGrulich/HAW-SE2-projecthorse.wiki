@@ -8,7 +8,9 @@ Für diejenigen, die dem TexturePacker über einige Parameter noch Dinge wie z.B
 
 **Nutzung der Assets**
 
-_TextureRegions:_ mit `getTextureRegions(levelID, filename)` wird die TextureRegion für das angegebene Level und der Bezeichnung (**ohne** extension) geladen. 
+_TextureRegions:_ mit `getTextureRegions(levelID, filename)` wird die TextureRegion für das angegebene Level und der Bezeichnung (**ohne** extension) geladen. **Alternativ** verwenden kann man auch `getAllTextureRegions(levelID)` und erhält eine Map<String, TextureRegion> die alle TextureRegions des Atlas "levelID" enthält.
+
+_Dateinamen:_ mit `getAllFileNames(levelID)` erhält man ein String-Array, das die original Dateinamen der Bilddateien enthält. 
 
 _Sounds:_ mit `loadSounds(levelID)` werden die Sounds des jeweiligen Levels geladen, mit `playSound(levelID, name)` wird der jeweilige Sound des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt und mit `changeSoundVolume(volume)` kann die Lautstärke (0.0 - 1.0) der Sounds angepasst werden.
 
