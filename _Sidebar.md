@@ -13,6 +13,7 @@
 * [AssetManager Usage](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/AssetManager-Usage)
 * [Swipe-Steuerung](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Steuerung-mittels-Wisch-Bewegungen)
 * [Das Lootsystem](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Das-Loot-System)
+* [Pferderassen-Logik](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Pferderassen-Logik)
 
 ***
 **Anleitungen**
