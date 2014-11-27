@@ -17,6 +17,12 @@ Intern verwendet der AudioManager eigene Varianten dieser Objekte.
 
 ## Benutzung
 
+Zunächst einmal sollte man wissen, dass der AudioManager zur Nutzung der Audio Ressourcen auf den AssetManager zurückgreift. Dieser muss die Ressourcen vorher laden. Hierzu dienen die Methoden  
+`AssetManager.loadSounds(levelID)`  
+und  
+`AssetManager.loadMusic(levelID)`  
+Diese müssen in jedem Fall vor der Referenzierung eines Sounds ausgeführt werden.
+
 Hier ein kleines Beispiel zum laden und abspielen eines Musikstückes:
 
 `Music lied = this.audioManager.getMusic("puzzle", "bett_pcm.wav");`  
