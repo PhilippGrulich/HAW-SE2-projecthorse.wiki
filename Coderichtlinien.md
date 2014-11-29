@@ -1,6 +1,6 @@
 Mit dem Eclipse Plugin "Checkstyle" sollen die Coderichtlinien eingehalten werden. Hier steht in mehreren Varianten beschrieben, wie das Plugin installiert werden kann: http://eclipse-cs.sourceforge.net/#!/install
 
-Sobald das Plugin installiert ist, geht ihr folgenden Weg: "Window" -> "Preferences" -> "Checkstyle" -> "New". Dort gebt ihr als Type "Internal Configuration" an, einen Namen und könnt dann die "checkstyle_config.xml" importieren. Dann noch eben auf Default setzen und das Preferences-Fenster wieder schließen. Anschließend mit Rechtsklick auf den Projekt-Ordner: "haw-projecthorse-core" -> "Properties" -> "Checkstyle". Unter "Simple - use the following check configuration for all files" die importierte config wählen und oben noch ein Häkchen bei "Checkstyle active for this project" setzen. Bestätigen und alles ist eingestellt :)
+Sobald das Plugin installiert ist, geht ihr folgenden Weg: **"Window" -> "Preferences" -> "Checkstyle" -> "New"**. Dort gebt ihr als Type "Internal Configuration" an, einen Namen und könnt dann die "checkstyle_config.xml" importieren. Dann noch eben auf Default setzen und das Preferences-Fenster wieder schließen. Anschließend mit Rechtsklick auf den Projekt-Ordner: **"haw-projecthorse-core" -> "Properties" -> "Checkstyle"**. Unter **"Simple - use the following check configuration for all files"** die importierte config wählen und oben noch ein Häkchen bei **"Checkstyle active for this project"** setzen. Bestätigen und alles ist eingestellt :)
 
 Hier ist nun ein "kleiner" Überblick zu den erstellten Regeln: 
 
