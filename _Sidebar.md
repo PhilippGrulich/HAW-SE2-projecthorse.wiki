@@ -22,4 +22,4 @@
 * [Was ist Scrum?](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Scrum)
 
 ***
-**Minispiel-Beschreibungen
+**Minispiel-Beschreibungen**
