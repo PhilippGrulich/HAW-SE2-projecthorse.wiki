@@ -8,6 +8,10 @@ Hier ist nun ein "kleiner" Überblick zu den erstellten Regeln:
 
 1. JavaDoc für Methoden
 
+1. Kein JavaDoc für Getter und Setter nötig
+
+1. Jede Klasse und jedes Interface benötigt JavaDoc mit @auhtor- und @version-Tag
+
 1. keine doppelten Imports 
 
 1. keine ungenutzten Imports
@@ -28,7 +32,7 @@ Hier ist nun ein "kleiner" Überblick zu den erstellten Regeln:
 
 1. wird equals() überschrieben, so muss auch hashcode() überschrieben werden
 
-1. keine illegalen Instanziierungen, da eine Factory an dieser Stelle besser geeignet ist (?)
+1. keine illegalen Instanziierungen, da eine Factory an dieser Stelle besser geeignet ist
 
 1. keine Anweisungen in Subausdrücken (String s = Integer.toString(i = 2);)
 
@@ -42,17 +46,17 @@ Hier ist nun ein "kleiner" Überblick zu den erstellten Regeln:
 
 1. Klassen, mit ausschließlich privaten Konstruktoren, müssen als final deklariert werden
 
-1. keine public Konstruktoren in Utility Klasse (?haben keine, daher die Fragen, ob wir dennoch prüfen?)
+1. keine public Konstruktoren in Utility Klasse
 
-1. zyklomatische Komplexität mit Maximum = 10 -> ggf. niedriger setzen: Generally 1-4 is considered good, 5-7 ok, 8-10 consider re-factoring, and 11+ re-factor now!
+1. Metriken werden hier nicht geprüft, da es anderes übersichtlicheres Tool gibt
 
-1. Array Type Style wie JavaStyle (?keine ahnung wie das aussieht..ihr?)
+1. Array Type Style wie JavaStyle
 
 1. Methoden- und Konstruktoren-Paramater als final deklarieren
 
 1. Dateien (.java etc.) sollten mit new line enden
 
-1. TODO's werden mit Hinweis angezeigt, wenn noch welche vorhanden sind -> somt ist gewährleistet, dass diese nicht vergessen werden (?sinnvoll?)
+1. TODO's werden mit Hinweis angezeigt, wenn noch welche vorhanden sind -> somt ist gewährleistet, dass diese nicht vergessen werden
 
 1. long-Werte müssen mit großem 'L' enden
 
@@ -76,6 +80,4 @@ Hier ist nun ein "kleiner" Überblick zu den erstellten Regeln:
  
 * Klassen- und Interfacedeklaration -> großer Anfangsbuchstabe und dann beliebig Groß-/Kleingeschrieben. Ziffern erlaubt, nur nicht zu Beginn
 
-Bei einigen war ich mir etwas unsicher wie genau die zu verstehen sind, bzw. ob diese auch Sinn machen für uns..Aber lasst einfach mal hören :)
-
-(update am 29.11.14 von eurem Qualitätsbeauftragten ;) )
+(update am 05.12.14 von eurem Qualitätsbeauftragten ;) )
