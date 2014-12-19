@@ -15,6 +15,7 @@
 * [Das Lootsystem](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Das-Loot-System)
 * [Pferderassen-Logik](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Pferderassen-Logik)
 * [Overlay-Modul](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Overlay-Modul)
+
 ***
 **Anleitungen**
 * [Eclipse Konfiguration und Erstinstallation des Projektes](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Eclipse-Konfiguration-und-Erstinstallation-des-Projektes)
