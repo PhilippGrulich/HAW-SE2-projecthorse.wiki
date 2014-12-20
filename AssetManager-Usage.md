@@ -12,11 +12,11 @@ _TextureRegions:_ mit `getTextureRegions(levelID, filename)` wird die TextureReg
 
 _Dateinamen:_ mit `getAllFileNames(levelID)` erhält man ein String-Array, das die original Dateinamen der Bilddateien enthält. 
 
-_Sounds:_ mit `loadSounds(levelID)` werden die Sounds des jeweiligen Levels geladen, mit `playSound(levelID, name)` wird der jeweilige Sound des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt und mit `changeSoundVolume(volume)` kann die Lautstärke (0.0 - 1.0) der Sounds angepasst werden.
+_Sounds:_ mit `loadSounds(levelID)` werden die Sounds des jeweiligen Levels geladen. Das Verwalten (Abspielen, Lautstärke etc.) der Sounds läuft über den AudioManager (s. Wiki-Eintrag).
 
-_Music:_ mit `loadMusic(levelID)` wird die Musik des jeweiligen Levels geladen, mit `playMusic(levelID, name)` wird die jeweilige Musik des Levels mit Angabe der Bezeichnung (**mit** extension) abgespielt, sowie mit `changeSoundVolume(levelID, name, volume)` kann die Lautstärke (0.0 - 1.0) der Musik angepasst und mit `turnMusicOff(levelID, name)` kann die Musik wieder abgestellt werden.
+_Music:_ mit `loadMusic(levelID)` wird die Musik des jeweiligen Levels geladen. Das Verwalten (Abspielen, Lautstärke etc.) der Musik läuft über den AudioManager (s. Wiki-Eintrag).
 
-_Fonts:_ die Funktion `getHeadlineFont(size)` gibt eine Bitmapfont zurück die sich ganz gut für Überschriften eignet. Mit `getTextFont(size)` wird eine Bitmapfont erzeugt die für Texte geeignet ist. Size ist vom selbstdefinierten Typ FontSize. Mit ihr wird die Schriftgröße angegeben. Die FontSize lässt folgende Werte zu: `DREISSIG, VIERZIG, SECHZIG`. 
+_Fonts:_ die Funktion `getHeadlineFont(size)` gibt eine Bitmapfont zurück die sich ganz gut für Überschriften eignet. Mit `getTextFont(size)` wird eine Bitmapfont erzeugt die für Texte geeignet ist. Size ist vom selbstdefinierten Typ FontSize. Mit ihr wird die Schriftgröße angegeben. Die FontSize lässt folgende Werte zu: `THIRTY, FORTY, SIXTY`. 
 
 Der AssetManager verfügt über ein, zwei weitere Funktionen die nützlich sein könnten, die hier nicht gelistet sind.
 
@@ -31,4 +31,4 @@ Die Eintragung der Lizenzen in die txt-files sieht wie folgt aus:
 Bsp.: 
 `worldmap; hintergrund.png; cc-0; unbekannt; kein Kommentar`
 
-Die letzten beiden Einträge sind technisch optional, will heißen: für die Prüfung irrelevant ;) Wichtig ist, dass mit Semikolon getrennt wird! Innerhalb derer dürfen aber keine Semikolons auftreten. Groß- und Kleinschreibung muss allerdings bei der LevelID und dem Dateinamen, nun 18.10.14, **doch beachtet werden** ;) Bei den Lizenzen ist dies nicht wichtig, aber achtet auf die Bindestriche!
+Die letzten beiden Einträge sind technisch optional, will heißen: für die Prüfung irrelevant ;) Wichtig ist, dass mit Semikolon getrennt wird! Innerhalb derer dürfen aber keine Semikolons auftreten. Groß- und Kleinschreibung muss allerdings bei der LevelID und dem Dateinamen, **doch beachtet werden** ;) Bei den Lizenzen ist dies nicht wichtig, aber achtet auf die Bindestriche!
