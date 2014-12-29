@@ -1,0 +1,2 @@
+Allgemein: Es handelt sich um kein Puzzle im klassischen Sinne. In diesem Spiel wird ein Bild in gleich geformte Teile zerlegt. Diese werden vor dem Spielanfang bereits auf dem Spielfeld verteilt, jedoch nicht auf den richtigen Plätzen.
+Das Ziel ist, die Puzzleteile auf die Plätze zu bringen, welche sie besetzen sollen, damit das richtige Bild entsteht.
