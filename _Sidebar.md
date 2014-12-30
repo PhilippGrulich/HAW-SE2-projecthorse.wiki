@@ -1,8 +1,5 @@
-**Home**
-* [Home] (https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki)
-
-***
 **Content**
+* [Home] (https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki)
 * [Grafik-Ressourcen](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Grafik-Ressourcen)
 
 ***
