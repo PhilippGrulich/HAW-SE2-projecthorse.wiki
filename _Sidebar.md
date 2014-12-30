@@ -11,6 +11,7 @@
 * [Coderichtlinien](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Coderichtlinien)
 * [Lizenz](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Lizenz)
 * [AssetManager Usage](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/AssetManager-Usage)
+* [AudioManager Usage](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/AudioManager)
 * [Swipe-Steuerung](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Steuerung-mittels-Wisch-Bewegungen)
 * [Das Lootsystem](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Das-Loot-System)
 * [Pferderassen-Logik](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Pferderassen-Logik)
@@ -25,4 +26,5 @@
 ***
 **Minispiel-Beschreibungen**
 * [Hütchenspiel](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/%5BBeschreibung%5D-H%C3%BCtchenspiel)
+* [Parcours](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/%5BBeschreibung%5D-Parcours)
 * [Puzzle](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Puzzle)
