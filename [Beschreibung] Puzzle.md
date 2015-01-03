@@ -1,8 +1,8 @@
-=Allgemein= 
+**Allgemein:** 
 Es handelt sich um kein Puzzle im klassischen Sinne. In diesem Spiel wird ein Bild in gleich geformte Teile zerlegt. Diese werden vor dem Spielanfang bereits auf dem Spielfeld verteilt, jedoch nicht auf den richtigen Plätzen.
 Das Ziel ist, die Puzzleteile auf die Plätze zu bringen, welche sie besetzen sollen, damit das richtige Bild entsteht.
 
-=Spielbeschreibung= 
+**Spielbeschreibung:** 
 In München hat man die Möglichkeit Puzzle zu spielen. Wenn man das Spiel gestartet hat, kann man eines der Pferdeporträts auszusuchen. Dies ist durch waagerechtes Wischen oder durch Anklicken der Pfeiltasten, links und rechts des Porträts, möglich. Durch einen Klick auf den „ok“-Button oberhalb des Bildes startet  man das eigentliche Spiel. 
 
 Das ausgewählte Bild wird in gleich große Teile aufgeteilt, welche zufällig angeordnet werden. Eines dieser Teile wird entfernt, um die anderen Teile beliebig verschieben zu können. Nun können lediglich die Teile verschoben werden, welche an die so entstandene Lücke angrenzen. Durch einen Klick auf einen dieser „Nachbarn“ wird dieser in die Lücke verschoben. 
