@@ -25,4 +25,4 @@
 **Minispiel-Beschreibungen**
 * [Hütchenspiel](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/%5BBeschreibung%5D-H%C3%BCtchenspiel)
 * [Parcours](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/%5BBeschreibung%5D-Parcours)
-* [Puzzle](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/Puzzle)
+* [Puzzle](https://github.com/PhilippGrulich/HAW-SE2-projecthorse/wiki/%5BBeschreibung%5D-Puzzle)
