@@ -1,1 +1,23 @@
-**Allgemeine Beschreibung**
+# **Allgemeine Beschreibung**
+Bei dem MemorySpiel geht es darum, Paare von identischen Karten zu finden. Wenn mann ein Paar erfolgreich findet, bekommt man dafür 10 Punkte. Man verliert dagegen 5 Punkte beim Aufdecken der falschen Karten. Am Ende jedes Spiel werden die Punkte berechnet und das Gewinn festgelegt. Mann bekommt erst ein Gewinn ab 20 Punkte. Beim Neustarten des Spiels werden die Punkte wieder auf 0 gesetzt.
+
+## **Genaue Beschreibung**
+Es gibt insgesamt 12 Karten, also 6 Paare. Der Spieler soll versuchen, alle Karten aufzudecken ohne das, dass zu viele Punkte zu verlieren.
+
+Für jedes eidentisches Paar bekommt der Spieler 10 Punkte.
+Für jedes falsches Paar werden 5 Punkte abgezogen. Die Punkte liegen trotzdem nie unter 0.
+
+Das Spiel endet nur wenn alle Karte schon aufgedeckt sind. Danach werden das Gewinn abhängig vom Puntktezustand festgelegt.
+
+**Gewinne**
+_**Ab 20 Punkte**_ PferdeStickers
+_**Ab 30 Punkte**_ Blumen
+_**Ab 45 Punkte**_ Steine
+
+Ein PopUp wird am Ende angezeigt und der Spieler kann sich dafür entschieden, noch eine Runde zu machen oder das Spiel zu verlassen. Beim Neustarten einer neuen Runde werden die Punkte gesettet.
+
+
+
+
+
+
