@@ -1,4 +1,4 @@
-## # **Allgemeine Beschreibung**
+## **Allgemeine Beschreibung**
 Bei dem MemorySpiel geht es darum, Paare von identischen Karten zu finden. Wenn mann ein Paar erfolgreich findet, bekommt man dafür 10 Punkte. Man verliert dagegen 5 Punkte beim Aufdecken der falschen Karten. Am Ende jedes Spiel werden die Punkte berechnet und das Gewinn festgelegt. Mann bekommt erst ein Gewinn ab 20 Punkte. Beim Neustarten des Spiels werden die Punkte wieder auf 0 gesetzt.
 
 ## **Genaue Beschreibung**
