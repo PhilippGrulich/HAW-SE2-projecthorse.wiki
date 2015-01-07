@@ -10,9 +10,13 @@ Für jedes falsches Paar werden 5 Punkte abgezogen. Die Punkte liegen trotzdem n
 Das Spiel endet nur wenn alle Karte schon aufgedeckt sind. Danach werden das Gewinn abhängig vom Puntktezustand festgelegt.
 
 **Gewinne**
+
 _**Ab 20 Punkte**_ PferdeStickers
+
 _**Ab 30 Punkte**_ Blumen
+
 _**Ab 45 Punkte**_ Steine
+
 
 Ein PopUp wird am Ende angezeigt und der Spieler kann sich dafür entschieden, noch eine Runde zu machen oder das Spiel zu verlassen. Beim Neustarten einer neuen Runde werden die Punkte gesettet.
 
