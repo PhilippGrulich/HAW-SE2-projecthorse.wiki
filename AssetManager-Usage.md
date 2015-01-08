@@ -26,7 +26,7 @@ Die Eintragung der Lizenzen in die txt-files sieht wie folgt aus:
 
 `<LevelID>; <Dateiname>; <Lizenz>; [<Autor>]; [<Quelle/Kommentare>]`
 
-`<Lizenz> := cc-0 | cc-by | selfmade`
+`<Lizenz> := cc-0 | cc-by | cc-by-sa 3.0 | selfmade`
 
 Bsp.: 
 `worldmap; hintergrund.png; cc-0; unbekannt; kein Kommentar`
