@@ -11,12 +11,19 @@ Das Spiel endet nur wenn alle Karte schon aufgedeckt sind. Danach werden das Gew
 
 **Gewinne**
 
-_**Ab 20 Punkte**_ PferdeStickers
+_**Ab 20 Punkte**_ Kleeblatt oder Eichel
 
-_**Ab 30 Punkte**_ Blumen
+_**30 Punkte**_ Trauben
 
-_**Ab 45 Punkte**_ Steine
+_**35 Punkte**_ Pfirsiche
 
+_**40 Punkte**_ Kirschen
+
+_**45 Punkte**_ Erdbeere
+
+_**50 Punkte**_ Rose oder Stern
+
+_**55 Punkte**_ blauer Diamant
 
 Ein Pop Up wird am Ende des Spiels angezeigt und der Spieler kann sich dafür entschieden, noch eine Runde zu machen oder das Spiel zu verlassen. Beim Neustarten einer neuen Runde werden die Punkte gesettet.
 
